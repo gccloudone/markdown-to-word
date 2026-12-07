@@ -139,5 +139,6 @@ fi
 
 python3 "$REPO_ROOT/scripts/update_header.py" "$OUTPUT_FILE" "$HEADER_TITLE" "$CLASSIFICATION"
 python3 "$REPO_ROOT/scripts/update_tables.py" "$OUTPUT_FILE"
+python3 "$REPO_ROOT/scripts/add_missing_styles.py" "$OUTPUT_FILE"
 
 echo "✅ Conversion successful: $OUTPUT_FILE"
