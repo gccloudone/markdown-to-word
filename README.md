@@ -45,7 +45,7 @@ OUTPUT_FILE="output/incident-response.docx" \
 
 1. **Pandoc** converts Markdown to DOCX using the SSC template
 2. **Lua filters** handle page breaks, table of contents, and Mermaid diagrams
-3. **Python scripts** post-process the DOCX (header, classification, table fonts)
+3. **Python scripts** post-process the DOCX (header, classification, table fonts, and paragraph styles that pandoc uses but the template lacks)
 
 ## GitHub Action
 
